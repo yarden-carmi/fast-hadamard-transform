@@ -1,0 +1,6 @@
+.env
+.pyc
+cache/
+__pycache__/
+.venv
+build/
